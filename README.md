@@ -1,6 +1,6 @@
 # Simple API with Ruby, Rails JWT, and SQLite
 
-<img src="https://github.com/user-attachments/assets/451aef64-5bc9-4e01-8fb0-0e56d2337eea" width="100%" alt="Go lang"/>
+<img src="https://github.com/user-attachments/assets/6a1d1438-858d-42db-ab66-882d09a2a9b2" width="100%" alt="Go lang"/>
 
 Este projeto é um estudo simples utilizando a linguagem Ruby, com o poderoso framework Rails, eu pessoalmente achei incrível o poder a facilidade de utilizar esse framework!
 
@@ -34,3 +34,5 @@ POST /login: Realiza o login do usuário e retorna um token JWT.
 GET /profile: Retorna as informações do perfil do usuário autenticado.
 
 # Prints
+![image](https://github.com/user-attachments/assets/e65a7209-5f08-4783-907c-dd0d9ba3f542)
+![image](https://github.com/user-attachments/assets/a37b014b-e004-45ca-8625-343c5ac3b692)
