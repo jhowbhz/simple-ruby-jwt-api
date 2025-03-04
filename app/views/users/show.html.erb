@@ -1,0 +1,8 @@
+<div class="bg-light p-5 rounded">
+  <h1 class="mb-4">Detalhes do Usuário: <%= @user.first_name %></h1>
+
+  <div class="d-flex gap-3">
+    <%= link_to "Voltar", users_path, class: "btn btn-secondary" %>
+    <%= link_to "Editar", edit_user_path(@user), class: "btn btn-warning" %>
+  </div>
+</div>

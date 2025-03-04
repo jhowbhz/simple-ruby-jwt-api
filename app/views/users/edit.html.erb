@@ -1,0 +1,27 @@
+<div class="bg-light p-5 rounded">
+  <h1 class="mb-4">New User</h1>
+
+  <%= form_with model: @user, class: "needs-validation" do |form| %>
+  
+    <div class="mb-3">
+      <%= form.label :first_name, class: "form-label" %>
+      <%= form.text_field :first_name, class: "form-control", required: true %>
+    </div>
+
+    <div class="mb-3">
+      <%= form.label :last_name, class: "form-label" %>
+      <%= form.text_field :last_name, class: "form-control", required: true %>
+    </div>
+
+    <div class="mb-3">
+      <%= form.label :username, class: "form-label" %>
+      <%= form.text_field :username, class: "form-control", required: true %>
+    </div>
+
+    <div class="d-flex gap-2">
+      <%= form.submit "Save", class: "btn btn-primary" %>
+      <%= link_to "Cancel", users_path, class: "btn btn-secondary" %>
+    </div>
+
+  <% end %>
+</div>

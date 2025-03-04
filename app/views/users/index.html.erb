@@ -1,0 +1,30 @@
+<div class="bg-light p-5 rounded">
+  <h1> Lista de Usuários </h1>
+
+  <%= link_to "Novo usuário", new_user_path, class: "btn btn-primary" %>
+  <hr />
+  
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th>Nome</th>
+        <th>Username</th>
+        <th>Email</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% @users.each do |user| %>
+        <tr>
+          <td><%= user.first_name %></td>
+          <td><%= user.username %></td>
+          <td><%= user.email %></td>
+          <td>
+            <%= link_to "Editar", edit_user_path(user), class: "btn btn-sm btn-warning" %>
+            <%= link_to "Excluir", user_path(user), method: :delete, class: "btn btn-sm btn-danger delete-link" %>
+          </td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+</div>
